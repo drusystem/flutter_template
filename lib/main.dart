@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_template/config/theme/app_theme.dart';
+import 'package:flutter_template/presentation/screens/home/home_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -14,11 +15,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: AppTheme(selectedColor: 0).getTheme(),
-      home: Scaffold(
-        body: Center(
-          child: Text("hello world"),
-        ),
-      )
+      home: HomeScreen()
     );
   }
 }
