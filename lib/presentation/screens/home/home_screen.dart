@@ -3,6 +3,8 @@ import 'package:flutter_template/config/menu/menu_items.dart';
 import 'package:go_router/go_router.dart';
 
 class HomeScreen extends StatelessWidget {
+  static const String name = 'home_screen';
+
   const HomeScreen({super.key});
 
   @override
@@ -52,6 +54,7 @@ class _CustomListTile extends StatelessWidget {
         //   );
         // Navigator.pushNamed(context, menuItem.link);
         context.push(menuItem.link);
+        // context.pushNamed(CardsScreen.name);
       },
     );
   }
