@@ -1,3 +1,4 @@
+
 import 'package:flutter_template/presentation/screens/screens.dart';
 import 'package:go_router/go_router.dart';
 
@@ -5,6 +6,11 @@ import 'package:go_router/go_router.dart';
 final appRouter = GoRouter(
   initialLocation: '/',
   routes: [
+    GoRoute(
+      path: '/counter',
+      name: CounterScreen.name,
+      builder: (context, state) => const CounterScreen(),
+    ),
     GoRoute(
       path: '/',
       name: HomeScreen.name,

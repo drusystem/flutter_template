@@ -15,6 +15,12 @@ class MenuItems {
 }
 
 const appMenuItems = <MenuItems>[
+   MenuItems(
+    title: 'Counter Screen', 
+    subTitle: 'Vista de conteo', 
+    link: '/counter', 
+    icon: Icons.add
+  ) ,
   MenuItems(
     title: 'Botones', 
     subTitle: 'Varios botones en FLutter', 

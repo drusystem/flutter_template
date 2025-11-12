@@ -7,5 +7,5 @@ export 'package:flutter_template/presentation/screens/ui_controls/ui_controls_sc
 export 'package:flutter_template/presentation/screens/buttons/buttons_screen.dart';
 export 'package:flutter_template/presentation/screens/cards/cards_screen.dart';
 export 'package:flutter_template/presentation/screens/home/home_screen.dart';
-
+export 'package:flutter_template/presentation/screens/counter/counter_screen.dart';
 
